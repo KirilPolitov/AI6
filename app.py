@@ -13,7 +13,7 @@ if st.button("add"):
       "description" : description,
       "image" : image_url
     })
-    st.sucess("added")
+    st.success("added")
   else:
     st.warning("enter all fields")
 if st.session_state.animals:
@@ -27,7 +27,7 @@ if st.session_state.animals:
       if a["name"] == remove_name:
         st.session_state.animals.remove(a)
         break
-    st.sucess("removed")
+    st.success("removed")
 st.header("galery")
 if st.session_state.animals:
   cols = st.colums(3)
