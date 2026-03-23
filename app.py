@@ -30,7 +30,7 @@ if st.session_state.animals:
     st.success("removed")
 st.header("galery")
 if st.session_state.animals:
-  cols = st.colums(3)
+  cols = st.columns(3)
   for idx, animal in enumerate(st.session_state.animals):
     with cols[idx % 3]:
       st.subheader(animal["name"])
